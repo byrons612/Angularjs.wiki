@@ -14,5 +14,6 @@ you should get the current version, if you get something different check for hel
 [installing node](https://docs.npmjs.com/getting-started/installing-node)
 
 **2. npm**: run the following command
+
 npm install npm@latest -g
 
