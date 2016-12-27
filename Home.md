@@ -1,6 +1,4 @@
 Welcome to my  Angularjs wiki!
 
-## INSTALLATION
-To start unsing this Angular seed project you need to follow the below steps:
-https://github.com/byrons612/Angularjs/wiki/_new#
+You may use this seed project as a base to start any other Angular project. See installation and configuration steps.
 
