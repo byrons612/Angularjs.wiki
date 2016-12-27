@@ -7,4 +7,4 @@ You may use this seed project as a base to start any other Angular project. Foll
 
 To clone this repo use:
 
-`git clone https://github.com/angular/quickstart.git quickstart`
+`git clone https://github.com/byrons612/Angularjs.git Angularjs`
